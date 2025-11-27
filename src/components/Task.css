@@ -1,0 +1,51 @@
+.task-container {
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.task-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.task-container section {
+  margin-bottom: 20px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.task-container h3 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.task-container ul {
+  padding-left: 20px;
+  margin: 5px 0;
+}
+
+.task-container li {
+  margin: 4px 0;
+}
+
+/* 8. Completed task style */
+.completed-task {
+  text-decoration: line-through;
+  color: green;
+  font-weight: bold;
+}
+
+/* 11. Clickable item style */
+.clickable-item {
+  cursor: pointer;
+}
+
+.clickable-item:hover {
+  text-decoration: underline;
+}
